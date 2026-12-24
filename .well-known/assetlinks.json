@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.mdalif_007.twa",
-    "sha256_cert_fingerprints": ["08:46:DB:73:AD:0C:77:31:81:9E:C7:E4:AB:C7:C1:35:7B:30:7A:CC:C1:25:51:4D:F9:80:F2:97:B0:54:6F:C2"]
+    "sha256_cert_fingerprints": [
+      "6C:3B:7B:B2:D1:12:B2:45:BC:4A:11:6D:EA:73:0D:45:14:7F:83:4A:FF:D6:B7:A2:58:BE:91:BE:50:7B:BD:AA",
+      "08:46:DB:73:AD:0C:77:31:81:9E:C7:E4:AB:C7:C1:35:7B:30:7A:CC:C1:25:51:4D:F9:80:F2:97:B0:54:6F:C2"
+    ]
   }
 }]
