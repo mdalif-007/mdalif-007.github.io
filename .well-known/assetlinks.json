@@ -1,8 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.mdalif_007.twa",
-    "sha256_cert_fingerprints": ["08:46:DB:73:AD:0C:77:31:81:9E:C7:E4:AB:C7:C1:35:7B:30:7A:CC:C1:25:51:4D:F9:80:F2:97:B0:54:6F:C2"]
-  }
-}]
